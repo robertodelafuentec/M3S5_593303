@@ -1,0 +1,47 @@
+.grid-container {
+    display: grid;
+    gap: 5px; /* espacio entre celdas */
+    margin-bottom: 30px;
+    height: 90vh;
+    border: 2px solid #333;
+    background: white;
+    padding: 10px;
+
+    grid-template-columns: 2fr 15fr 3fr;
+    grid-template-rows: 5fr 8fr 8fr 8fr 2fr;
+    grid-template-areas:
+    "header header header"
+    "sidebar  main  wildcard1"
+    "sidebar  main  wildcard2"
+    "sidebar  main  wildcard3"
+    "footer footer  footer";
+}
+
+header      { grid-area: header; background: rgb(0, 122, 255); }
+#sidebar    { grid-area: sidebar;  background: rgb(200, 222, 245); }
+main        { grid-area: main;   background: rgb(232, 236, 239); }
+#wildcard1  {grid-area: wildcard1; background: rgb(204, 255, 188)}
+#wildcard2  {grid-area: wildcard2; background: rgb(204, 255, 188)}
+#wildcard3  {grid-area: wildcard3; background: rgb(204, 255, 188)}
+footer      { grid-area: footer; background: rgb(53, 58, 64); }
+
+header, main, footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+#sidebar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.wildcard {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
